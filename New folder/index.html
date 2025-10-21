@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="number" placeholder="please enter your age" id="age">
+    <br><br>
+    <button onclick="Show()">Submit</button>
+    <br><br>
+    <p id="demo"></p>
+
+
+    <script>
+
+        let age = document.querySelector("#age");
+        let demo = document.querySelector("#demo");
+
+
+        function Show(){
+            if(age.value >= 18){
+                demo.textContent = "OK";
+            }
+            else{
+                demo.textContent="You cant";
+            }   
+        }
+    </script>
+</body>
+</html>
